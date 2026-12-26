@@ -27,7 +27,7 @@ eshop-responsive-storefront/
 ## 🚀 How to Run Locally
 
 1. Clone the repository:bash
-git clone https://github.com/anthathishivani14-pixel/eshop-responsive-storefront.git
+git clone https://github.com/anthatishivani14-pixel/eshop-responsive-storefront.git
 Use code with caution.
 2. Open the project:
 Open the project folder and launch index.html directly in your browser or using the Live Server extension in VS Code.
